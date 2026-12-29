@@ -1,2 +1,2 @@
 # Python-Learning
-Small Python projects, CLI tools, Pygame animations, and basic ML experiments.
+Small Python projects, console programs, Pygame animations, and basic ML experiments.
